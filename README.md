@@ -12,6 +12,11 @@ Reusable tools and templates for running a celebrity death pool in GitHub. The f
 | Season monitoring | Periodically check public sources for death reports and accept evidence from players. Record dates and links for commissioner review. |
 | Season close | Calculate provisional standings using approved records and season rules. Let the commissioner review and publish final scores and tie-break results. |
 
+## Picks awaiting a ruling
+
+- Keep the current turn clock running when a complete, timely pick requires a human ruling. If the deadline arrives while the ruling is pending, provisionally accept the pick, show that status on the board, and advance the draft with the next player's window starting at the deadline.
+- Preserve the submission timestamp and the provisional acceptance timestamp. If the pick is later upheld, retain its original selection time. If it is ruled invalid, apply the season's replacement rules and preserve subsequent valid picks.
+
 ## Selection challenges
 
 - Let an authenticated player flag a specific pick, state the reason, and optionally attach a rule citation or evidence links. Record the submission time and notify the assigned reviewer and the player whose pick was challenged.
