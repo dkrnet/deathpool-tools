@@ -17,7 +17,8 @@ Reusable tools and templates for running a celebrity death pool in GitHub. The f
 - Let an authenticated player flag a specific pick, state the reason, and optionally attach a rule citation or evidence links. Record the submission time and notify the assigned reviewer and the player whose pick was challenged.
 - Track challenges as pending or resolved. A flag opens a review. Apply the approved season rules to draft timing, pick status, and any replacement while a challenge is pending or after it is upheld.
 - The commissioner normally rules on the challenge and records the decision, rationale, and any resulting roster correction. Preserve the original selection and the ruling in the audit history.
-- Proposed recusal policy for league approval: when the challenged pick belongs to the commissioner, route the case to a rules-designated alternate with no conflict. If no eligible alternate is available, keep the case pending and use the league's approved fallback. Enforce the assignment so the commissioner cannot rule on their own pick.
+- For challenges involving a conflict of interest for the commissioner, including challenges to their own picks, route the case to a designated alternate commissioner. The alternate must be a different person, must not be a player in the active season, and must have no conflict in the case.
+- Enforce the non-player requirement against the active season roster when assigning the alternate, when roster membership changes, and before accepting a ruling. Use verified account identities for the comparison. If no eligible alternate is available, leave the challenge pending for the league's approved fallback.
 
 ## Design boundaries
 
@@ -28,4 +29,4 @@ Reusable tools and templates for running a celebrity death pool in GitHub. The f
 
 ## First milestone
 
-Build the preseason and draft workflows first. Rehearse with a mock snake draft that exercises a round reversal, duplicate pick, ambiguous eligibility, an expired turn, and challenges to both a player's and the commissioner's picks before enabling live notifications.
+Build the preseason and draft workflows first. Rehearse with a mock snake draft that exercises a round reversal, duplicate pick, ambiguous eligibility, an expired turn, challenges to both a player's and the commissioner's picks, and rejection of a ruling from an alternate who is on the active roster before enabling live notifications.
