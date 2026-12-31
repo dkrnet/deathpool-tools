@@ -32,6 +32,25 @@ Reusable tools and templates for running a celebrity death pool in GitHub. The f
 - Use submission timestamps to resolve deadlines. Make updates and notices safe to retry without creating duplicate picks or messages.
 - Treat automated evidence checks as preliminary. The commissioner resolves disputed eligibility, verifies death reports, and approves final standings.
 
+## Draft sequencing and deadline settings
+
+Make the sequencing method and each deadline independently configurable per season. Ship these defaults from the 2028 draft rules.
+
+| Setting | Default |
+|---|---|
+| Draft sequencing | Snake draft with a randomized opening order after signups close |
+| Selection window | 12 hours per turn |
+| Draft-start notice | At least 24 hours before the draft |
+| Missed-pick makeup window | 48 hours after the regular draft ends |
+| Deferred replacement window | 48 hours after the later of regular draft completion or official invalidation notice |
+| Category challenge window | 48 hours after selection or category reassignment |
+| Preseason amendment voting and fallback conflict voting | 48 hours from official notification |
+| Amendment and authoritative rules deadline | No later than 24 hours before the draft starts |
+| Notice before resuming after a channel outage | At least 2 hours |
+| Post-season verification | 10 calendar days after the season ends, in the league time zone |
+
+Calculate deadlines from the triggering event and the season's approved configuration. Keep timing behavior, such as provisional acceptance at turn expiry and immediate replacements bounded by the next turn, separate from the sequencing method. Validate and snapshot the approved settings before the draft. Prevent routine configuration edits from altering live deadlines or order.
+
 ## First milestone
 
 Build the preseason and draft workflows first. Rehearse with a mock snake draft that exercises a round reversal, duplicate pick, ambiguous eligibility, an expired turn, challenges to both a player's and the commissioner's picks, and rejection of a ruling from an alternate who is on the active roster before enabling live notifications.
