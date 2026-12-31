@@ -38,7 +38,8 @@ Make the sequencing method and each deadline independently configurable per seas
 
 | Setting | Default |
 |---|---|
-| Draft sequencing | Snake draft with a randomized opening order after signups close |
+| Draft sequencing | Snake |
+| Opening order | Randomized after signups close |
 | Selection window | 12 hours per turn |
 | Draft-start notice | At least 24 hours before the draft |
 | Missed-pick makeup window | 48 hours after the regular draft ends |
@@ -48,6 +49,16 @@ Make the sequencing method and each deadline independently configurable per seas
 | Amendment and authoritative rules deadline | No later than 24 hours before the draft starts |
 | Notice before resuming after a channel outage | At least 2 hours |
 | Post-season verification | 10 calendar days after the season ends, in the league time zone |
+
+Support three sequencing methods. For an opening order of A–B–C–D, the first four rounds are:
+
+| Method | Round 1 | Round 2 | Round 3 | Round 4 |
+|---|---|---|---|---|
+| Snake | ABCD | DCBA | ABCD | DCBA |
+| Linear | ABCD | ABCD | ABCD | ABCD |
+| Third-round reversal | ABCD | DCBA | DCBA | ABCD |
+
+Third-round reversal continues alternating after Round 3. Allow the league to randomize the opening order or use a commissioner-supplied order with each active player represented exactly once. Validate and record the opening order before generating the pick sequence. Use the same turn clock, pick validation, and notifications for all three methods. Defer auction and salary-cap formats to a separate workflow.
 
 Calculate deadlines from the triggering event and the season's approved configuration. Keep timing behavior, such as provisional acceptance at turn expiry and immediate replacements bounded by the next turn, separate from the sequencing method. Validate and snapshot the approved settings before the draft. Prevent routine configuration edits from altering live deadlines or order.
 
